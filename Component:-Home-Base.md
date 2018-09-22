@@ -1,6 +1,6 @@
 # Home Base
 
-## JSON
+## Model
 
 ```js
 // Coordinates are [ x, y ]; x is (0-3), y = (0-3)
@@ -8,10 +8,45 @@
 // Status is the enemy type it is capable of clearing
 
 {
+	"size": [ 4, 4 ], // How wide, how tall?
 	"1P": {
-		"coords": [	0, 0 ],
-		"orientation": "N",
-		"status": "A"
+		"coords": [	0, 0 ], // Where is 1P in the base?
+		"orientation": "N", // What direction is 1P facing?
+		"status": "A" // What color is 1P?
 	}
 }
 ```
+
+## View
+```html
+<div class="home-base">
+	<div class="home-base__square">
+		<div class="player player--a"> <!-- The `player--a` bit indicates his color -->
+		</div>
+	</div>
+	<div class="home-base__square"></div>
+	<div class="home-base__square"></div>
+	<div class="home-base__square"></div>
+
+	<div class="home-base__square"></div>
+	<div class="home-base__square"></div>
+	<div class="home-base__square"></div>
+	<div class="home-base__square"></div>
+
+	<div class="home-base__square"></div>
+	<div class="home-base__square"></div>
+	<div class="home-base__square"></div>
+	<div class="home-base__square"></div>
+
+	<div class="home-base__square"></div>
+	<div class="home-base__square"></div>
+	<div class="home-base__square"></div>
+	<div class="home-base__square"></div>
+</div>
+```
+
+## Controller
+When the player presses a direction key his orientation is updated to that direction
+When the player presses a direction key, if there are any empty squares in that direction from the player's avatar, the player's coords are updated with that location
+When the player presses a direction key, if there are no empty squares in that direction from the player's avatar, the player's coords are not updated
+When the player presses the spacebar, he attacks in the direction he is oriented
