@@ -21,7 +21,8 @@
 ```html
 <div class="home-base">
 	<div class="home-base__square">
-		<div class="player player--a"> <!-- The `player--a` bit indicates his color -->
+		<div class="player player--a">
+			<!-- The `player--a` bit indicates his color -->
 		</div>
 	</div>
 	<div class="home-base__square"></div>
