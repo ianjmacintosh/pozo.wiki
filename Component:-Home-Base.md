@@ -21,8 +21,9 @@
 ```html
 <div class="home-base">
 	<div class="home-base__square">
-		<div class="player player--a">
-			<!-- The `player--a` bit indicates his color -->
+		<div class="player player--a player--north">
+			<!-- The `player--a` bit indicates his color; could be `...b` or `...c` or whatever -->
+			<!-- The `player--north` bit indicates his orientation; could be `...north` or `...south` or whatever -->
 		</div>
 	</div>
 	<div class="home-base__square"></div>
