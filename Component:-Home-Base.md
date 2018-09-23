@@ -50,6 +50,6 @@ https://codepen.io/ianjmacintosh/pen/GXebOE
 
 ## Controller
 * When the player presses a direction key his orientation is updated to that direction
-* When the player presses a direction key, if there are any empty squares in that direction from the player's avatar, the player's coords are updated with that location
-* When the player presses a direction key, if there are no empty squares in that direction from the player's avatar, the player's coords are not updated
+* When the player presses a direction key, if there are any empty squares in that direction from the player's avatar, the controller updates the homebase's 1P coords state to reflect the new location
+* When the player presses a direction key, if there are no empty squares in that direction from the player's avatar, the homebase's 1P coords are not updated
 * When the player presses the spacebar, he attacks in the direction he is oriented
