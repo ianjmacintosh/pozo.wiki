@@ -37,7 +37,7 @@ Not sure yet
 
 #### App
 
-```json
+```js
 let board = {
   north: [
     [
