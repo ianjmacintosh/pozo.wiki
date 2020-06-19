@@ -85,6 +85,18 @@ End level when elimination counter hits 0
 * Input: Queue, color
 * Output: Visual representation of hero and queue is updated
 
+### Routine: Strike monster
+* Preconditions: The monster knows its queue, its position within that queue, and its color
+* Postconditions: Monster is updated based on strike
+* Input: Specific monster (maybe this method is on the monster, not a general routine?), striker color
+* Output: Monster is updated
+
+### Routine: 
+* Preconditions: 
+* Postconditions: 
+* Input: 
+* Output: 
+
 ## Review and Test the Class as a Whole
 
 ### Previous Notes
