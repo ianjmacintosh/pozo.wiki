@@ -65,7 +65,15 @@ let board = {
     [ ],
     [ ]
   ],
-};
+},
+  hero = {
+    color: 0,
+    x: 0,
+    y: 2,
+    orientation: north
+  },
+  score = 200,
+  monstersRemaining = 28;
 ```
 
 | Key   | Data Type | Value |
