@@ -39,7 +39,7 @@ Not sure yet
 
 ```js
 let board = {
-  north: [
+  north: [ // Northern and southern queues will end the game when their length > 5
     [
       0 // This character represents a monster, the digit is its color
     ],
@@ -47,7 +47,7 @@ let board = {
     [ ],
     [ ]
   ],
-  west: [
+  west: [ // Western and eastern queues will end the game when their length > 8
     [ ],
     [ ],
     [ ],
