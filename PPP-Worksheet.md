@@ -33,6 +33,45 @@ Not sure yet
 
 ## Create a General Design for the Class
 
+### States
+
+#### App
+
+```json
+let board = {
+  north: [
+    [
+      0 // This character represents a monster, the digit is its color
+    ],
+    [ ],
+    [ ],
+    [ ]
+  ],
+  west: [
+    [ ],
+    [ ],
+    [ ],
+    [ ]
+  ],
+  east: [
+    [ ],
+    [ ],
+    [ ],
+    [ ]
+  ],
+  south: [
+    [ ],
+    [ ],
+    [ ],
+    [ ]
+  ],
+};
+```
+
+| Key   | Data Type | Value |
+| :---- | :-------- | :---- |
+| Board | Object of arrays | See above schema |
+
 ### Can this process be broken up into steps?
 Yes.
 
@@ -89,13 +128,31 @@ End level when elimination counter hits 0
 * Preconditions: The monster knows its queue, its position within that queue, and its color
 * Postconditions: Monster is updated based on strike
 * Input: Specific monster (maybe this method is on the monster, not a general routine?), striker color
-* Output: Monster is updated
+* Output: Monster is updated, remaining monster counter is decremented (if monster is eliminated)
 
-### Routine: 
-* Preconditions: 
-* Postconditions: 
-* Input: 
-* Output: 
+### Routine: Update character color
+* Preconditions: None
+* Postconditions: State for hero reflects new color
+* Input: New color
+* Output: Hero icon is new color
+
+### Routine: Update score
+* Preconditions: Streak is accurate
+* Postconditions: Streak is accurate -- "false" if zero monsters were eliminated, "true" otherwise, score is updated
+* Input: Number of monsters eliminated
+* Output: None
+
+### Routine: Update elimination counter
+* Preconditions: None
+* Postconditions: Elimination counter is updated, end level if <= 0
+* Input: Number of monsters eliminated
+* Output: None
+
+### Routine: End Level
+* Preconditions: Elimination counter is zero
+* Postconditions: Level is restarted
+* Input: None
+* Output: None
 
 ## Review and Test the Class as a Whole
 
