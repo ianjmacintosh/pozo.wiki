@@ -72,13 +72,21 @@ let board = {
     y: 2,
     orientation: north
   },
+  streaking = true,
   score = 200,
   monstersRemaining = 28;
 ```
 
-| Key   | Data Type | Value |
-| :---- | :-------- | :---- |
-| Board | Object of arrays | See above schema |
+#### Hero
+
+```js
+let hero = {
+    color: 0,
+    x: 0,
+    y: 2,
+    orientation: north
+  }
+```
 
 ### Can this process be broken up into steps?
 Yes.
