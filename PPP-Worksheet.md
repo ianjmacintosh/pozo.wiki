@@ -33,6 +33,16 @@ Not sure yet
 
 ## Create a General Design for the Class
 
+### Components
+* App
+* Scoreboard
+* Field
+* Queue
+* Monster
+* Homebase
+* Hero
+* Counter
+
 ### States
 
 #### App
