@@ -52,26 +52,38 @@ Update score and elimination counter
 End level when elimination counter hits 0
 
 ### What methods line up with those steps?
-* Generate board
+* Handle movement
 * Add monster
 * Update interval
 * Strike queue
   * Strike monster
-* Update character
+  * Update character color
 * Update score
 * Update elimination counter
   * End level
 
 ### Open Questions
-* How do I store the input and output BMPs?
-
-* Define the steps as routines, considering what inputs and outputs they will take and make. Are they functions or procedures? If they're functions, what do they accept as arguments? What do they yield? If they're procedures, what preconditions need to be met? What condition do they create?
+* How should queues be represented? What data structure?
 
 ## Construct the Routines within the Class
-It turns out I only need to fill in the filter helpers based on the requirements
 
-Each gets the dimensions of the image and the image as an array
-Each needs to modify the image in place and return no value.
+### Add monster
+* Preconditions: None
+* Postconditions: A column has a new monster
+* Inputs: Color, queue
+* Outputs: State is updated with new monster in queue, we have determined game is still playable
+
+### Handle movement
+* Preconditions: We know hero's current location and orientation
+* Postconditions: Hero's location and orientation are updated
+* Input: Direction
+* Output: Visual representation of hero within base is updated
+
+### Strike queue
+* Preconditions: We know status of affected queue
+* Postconditions: Queue is updated
+* Input: Queue, color
+* Output: Visual representation of hero and queue is updated
 
 ## Review and Test the Class as a Whole
 
