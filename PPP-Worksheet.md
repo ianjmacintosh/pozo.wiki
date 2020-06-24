@@ -131,7 +131,7 @@ Remove monsters as player moves hero to remove them
           * If no next monster exists on queue, call Counter.update() and Scoreboard.update()
             * Scoreboard.update() manages streak tally? Need to figure out how to manage this
         * Queue.reportElimination sets streak to on
-      * If color does not match monster color, report streak over via App.endStreak()
+      * If color does not match monster color, report streak over via App.endStreak() and update hero color via Hero.changeColor()
 
 * Step 4
 Update score and elimination counter
