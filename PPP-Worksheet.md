@@ -103,7 +103,7 @@ Yes.
 
 * Step 1
 Render board
-  * Call App.render
+  * Call App.setStage()
     * Number of monsters in stage (e.g., 50)
     * Rate of monster creation (interval at which a new monster created; e.g., 3)
     * Wave duration (interval at which rate accelerates; e.g., 10)
