@@ -132,19 +132,22 @@ End level when elimination counter hits 0
 
 ## Construct the Routines within the Class
 
-### Add monster
+### App Class
+#### Add monster
 * Preconditions: None
 * Postconditions: A column has a new monster
 * Inputs: Color, queue
 * Outputs: State is updated with new monster in queue, we have determined game is still playable
 
-### Handle movement
+### Hero Class
+#### Walk
 * Preconditions: We know hero's current location and orientation
 * Postconditions: Hero's location and orientation are updated
 * Input: Direction
 * Output: Visual representation of hero within base is updated
 
-### Strike queue
+### Queue Class
+#### Strike
 * Preconditions: We know status of affected queue
 * Postconditions: Queue is updated
 * Input: Queue, color
