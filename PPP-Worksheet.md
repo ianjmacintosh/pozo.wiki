@@ -112,9 +112,26 @@ Render board
 
 * Step 2
 Add monsters periodically, going faster as level goes on
+  * Every `monsterDuration` seconds, call App.addMonster(randomField, randomQueue, randomColor)
+    * Update state to add monster of randomColor to randomQueue of randomField
+    * Create new Monster component within the appropriate queue
+  * Every `waveDuration` seconds, multiply `monsterDuration` by `accelerationRate`
 
 * Step 3
 Remove monsters as player moves hero to remove them
+  * Player moves in field, calling Hero.move() for each movement
+    * Each movement updates app state for Hero
+    * CSS variables get updated to move Hero within grid (`grid-row` & `grid-column` to reflect x and y)
+  * Player calls App.strike()
+    * Read hero coords and direction to determine which queue to strike
+    * Call Queue.strike() on appropriate queue
+    * Call Monster.strike() on front monster on appropriate queue, handling passing-through
+      * If color matches monster color, report elimination via Queue.reportElimination()
+        * Queue.reportElimination calls Monster.strike() on next monster (if exists)
+          * If no next monster exists on queue, call Counter.update() and Scoreboard.update()
+            * Scoreboard.update() manages streak tally? Need to figure out how to manage this
+        * Queue.reportElimination sets streak to on
+      * If color does not match monster color, report streak over via App.endStreak()
 
 * Step 4
 Update score and elimination counter
