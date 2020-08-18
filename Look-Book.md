@@ -7,6 +7,12 @@
 * Zydeco harmonica
 * Marimba
 
+## Shapes
+* Squiggle
+* Triangle
+* Half-circle
+* Square with square cut-off corner (Stealth bomber shape?)
+
 ## Colors
 * Black
 * White background
@@ -17,6 +23,7 @@
 
 ## Images
 * Negative space
+* High contrast
 * Geometry
 * Memphis pattern shapes (squiggle, square)
 * Black and white noise pattern (macaroni or curvy squiggles)
