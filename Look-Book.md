@@ -27,6 +27,8 @@
 * Light purple like Dodge Neon color
 * Pastel red?
 * https://coolors.co/af2bbf-a14ebf-6c91bf-5fb0b7-5bc8af
+* My Palette
+  * https://coolors.co/8379d4-9ae15f-f9da00-ffffff-000000-3bdbf6-ff5400
 
 ## Images
 * Negative space
