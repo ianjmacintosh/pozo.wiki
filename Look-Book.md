@@ -24,6 +24,9 @@
 * Fast-forward high-speed feeling
 * Hard thick shadow
 * Crappy light handwriting font: https://www.youtube.com/watch?v=I9F5yzmItCk&t=19m26s
+  * https://fonts.google.com/specimen/Charm?category=Handwriting#standard-styles
+  * https://fonts.google.com/specimen/Bilbo?category=Handwriting&preview.text=Play,+Instructions,+Options,+Credits&preview.text_type=custom
+  * https://fonts.google.com/specimen/Quintessential?category=Handwriting&preview.text=Play,+Instructions,+Options,+Credits&preview.text_type=custom
 
 ![](https://img.discogs.com/xt9TL7wQe1YdNsPblpkFMHLZYYc=/fit-in/600x600/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-7773669-1448477761-1101.jpeg.jpg)
 
