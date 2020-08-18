@@ -46,6 +46,7 @@ https://guides.lib.uw.edu/research/openresources/music
 * Hard thick shadow
 * Memphis design: https://www.shutterstock.com/blog/memphis-style-design-trend-explained
   * https://www.flickr.com/photos/memphis-milano/page2/
+  * https://www.google.com/search?q=memphis+pattern&sxsrf=ALeKk017JCBxFNpTaD-1mav-wT4AX_dRxg:1597781715086&tbm=isch&source=iu&ictx=1&fir=F4Dz0aHEIXll7M%252CyPRUBNkMJDVgyM%252C_&vet=1&usg=AI4_-kRrK1oHEkyTyHyWzzpBtptjhXenJQ&sa=X&ved=2ahUKEwjqjbncyKXrAhWS1VkKHXwYAlIQ_h0wBHoECAwQCg&biw=1680&bih=920#imgrc=F4Dz0aHEIXll7M
 * Crappy light handwriting font: https://www.youtube.com/watch?v=I9F5yzmItCk&t=19m26s
   * https://fonts.google.com/specimen/Charm?category=Handwriting#standard-styles
   * https://fonts.google.com/specimen/Bilbo?category=Handwriting&preview.text=Play,+Instructions,+Options,+Credits&preview.text_type=custom
