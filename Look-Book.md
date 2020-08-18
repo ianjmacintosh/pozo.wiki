@@ -6,6 +6,9 @@
 * Clarinet? https://www.youtube.com/watch?v=ypnKc0t2hyk
 * Zydeco harmonica
 * Marimba
+* https://www.bensound.com/royalty-free-music/jazz
+  * Jazzy Frenchy
+  * Jazz Comedy
 
 ## Shapes
 * Squiggle
