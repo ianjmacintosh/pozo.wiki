@@ -24,6 +24,7 @@
 * Fast-forward high-speed feeling
 * Hard thick shadow
 * Memphis design: https://www.shutterstock.com/blog/memphis-style-design-trend-explained
+  * https://www.flickr.com/photos/memphis-milano/page2/
 * Crappy light handwriting font: https://www.youtube.com/watch?v=I9F5yzmItCk&t=19m26s
   * https://fonts.google.com/specimen/Charm?category=Handwriting#standard-styles
   * https://fonts.google.com/specimen/Bilbo?category=Handwriting&preview.text=Play,+Instructions,+Options,+Credits&preview.text_type=custom
