@@ -1,3 +1,17 @@
+## Feelings
+* "Groove is in the Heart"
+* Dodge Neon
+
+
+## Colors
+* Movie theater cup teal
+* Light purple like Dodge Neon color
+
+## Images
+
+* Memphis pattern shapes (squiggle, square)
+* Black and white noise pattern (macaroni or curvy squiggles)
+
 ![](https://img.discogs.com/xt9TL7wQe1YdNsPblpkFMHLZYYc=/fit-in/600x600/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-7773669-1448477761-1101.jpeg.jpg)
 
 ![](https://newretrowave.com/wp-content/uploads/2017/07/PatrickNagel.jpgPatrickNagel.jpeg)
@@ -5,3 +19,5 @@
 ![](https://img.discogs.com/oNxO-KgifeNhcNE8d_d8ij3hng8=/fit-in/600x542/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-2909882-1461909317-5135.jpeg.jpg)
 
 ![](https://i.pinimg.com/564x/e6/99/e5/e699e58009ad2bfe5f2e152b18dc03a0.jpg)
+
+![](https://i.pinimg.com/564x/59/97/27/5997270860a10c9e2760e173256d802d.jpg)
