@@ -8,6 +8,7 @@
 * Marimba
 
 ## Music
+https://guides.lib.uw.edu/research/openresources/music
 * https://www.bensound.com/royalty-free-music/jazz
   * Jazzy Frenchy
   * Jazz Comedy
