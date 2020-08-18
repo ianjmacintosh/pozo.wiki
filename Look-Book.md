@@ -14,6 +14,8 @@ https://guides.lib.uw.edu/research/openresources/music
   * Jazz Comedy
 * https://audionautix.com/
   * Panama Hat (no vocal)
+* https://studio.youtube.com/channel/UCtwSHJVLqq-qP51UvD3ZnPA/music?utm_campaign=upgrade&utm_medium=redirect&utm_source=%2Faudiolibrary%2Fmusic
+  * Piano Store
 
 ## Shapes
 * Squiggle
