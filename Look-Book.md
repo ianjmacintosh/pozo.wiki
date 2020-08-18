@@ -4,7 +4,7 @@
 
 
 ## Colors
-* Movie theater cup teal
+* Movie theater cup teal [Jazz wiki](https://en.wikipedia.org/wiki/Jazz_(design)#/media/File:Solo_Jazz_design.jpg)
 * Light purple like Dodge Neon color
 
 ## Images
