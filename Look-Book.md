@@ -2,15 +2,27 @@
 * "Groove is in the Heart"
 * Dodge Neon
 
+## Sounds
+* Clarinet? https://www.youtube.com/watch?v=ypnKc0t2hyk
+* Zydeco harmonica
+* Marimba
 
 ## Colors
+* Black
+* White background
 * Movie theater cup teal [Jazz wiki](https://en.wikipedia.org/wiki/Jazz_(design)#/media/File:Solo_Jazz_design.jpg)
 * Light purple like Dodge Neon color
+* Pastel red?
 
 ## Images
-
+* Negative space
+* Geometry
 * Memphis pattern shapes (squiggle, square)
 * Black and white noise pattern (macaroni or curvy squiggles)
+* White paper texture?
+* Fast-forward high-speed feeling
+* Hard thick shadow
+* Crappy light handwriting font: https://www.youtube.com/watch?v=I9F5yzmItCk&t=19m26s
 
 ![](https://img.discogs.com/xt9TL7wQe1YdNsPblpkFMHLZYYc=/fit-in/600x600/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-7773669-1448477761-1101.jpeg.jpg)
 
