@@ -13,6 +13,7 @@
 * Movie theater cup teal [Jazz wiki](https://en.wikipedia.org/wiki/Jazz_(design)#/media/File:Solo_Jazz_design.jpg)
 * Light purple like Dodge Neon color
 * Pastel red?
+* https://coolors.co/af2bbf-a14ebf-6c91bf-5fb0b7-5bc8af
 
 ## Images
 * Negative space
